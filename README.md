@@ -74,3 +74,5 @@ Las reglas solo dejan leer y escribir las tareas propias y validan cada campo.
 ## Publicar en Vercel
 
 Importar el repositorio, framework **Vite**, build `npm run build`, salida `dist`, y cargar las cuatro variables `VITE_FIREBASE_*` en Settings → Environment Variables.
+https://tp-2-lopez-valenzuela.vercel.app/
+
