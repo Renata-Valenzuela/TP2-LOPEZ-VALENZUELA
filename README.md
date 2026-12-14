@@ -14,7 +14,7 @@ Además tiene una sección de **gráficos**: avance (tareas hechas), horas pendi
 - **Tailwind CSS v4** para los estilos y **Motion** para las animaciones
 - **Firebase**: Authentication (acceso anónimo) y **Cloud Firestore** (base de datos)
 - **API de feriados de ArgentinaDatos** (`https://api.argentinadatos.com/v1/feriados/{año}`): el planificador no pone trabajo los feriados y el calendario los marca.
-- **API de feriados de Google Calendar** (`(https://console.cloud.google.com/apis/library/calendar-json.googleapis.com?project=elated-coral-517720-a5)}`): pensado para que se guarde automaticamente en google Calendar
+- **API de Google Calendar** (`(https://console.cloud.google.com/apis/library/calendar-json.googleapis.com?project=elated-coral-517720-a5)}`): pensado para que se guarde automaticamente en google Calendar
 - Publicada en **Vercel**
 
 ## Cómo correrlo
