@@ -2,6 +2,7 @@ import { CalendarDays, ListTodo, Plus, RotateCcw, RotateCw, Sparkles, Zap } from
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Agenda } from './components/Agenda'
 import { Avisos } from './components/Avisos'
+import { BotonCalendar } from './components/BotonCalendar'
 import { DialogoBorrar } from './components/DialogoBorrar'
 import { FormularioTarea } from './components/FormularioTarea'
 import { Hoja } from './components/Hoja'
@@ -196,6 +197,9 @@ export default function App() {
               />
             ) : (
               <>
+              <div className="flex justify-end">
+  <BotonCalendar uid={uid} bloques={plan.bloques} tareas={porId} avisar={avisar} />
+</div>
                 <div className="lg:hidden">
                   <Segmentado
                     id="vista"
