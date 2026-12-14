@@ -71,8 +71,9 @@ Las reglas solo dejan leer y escribir las tareas propias y validan cada campo.
 - `src/planificador.js`: el algoritmo que arma la agenda.
 - `src/components/`: interfaz (agenda semanal, lista de tareas, formulario, resumen).
 - `src/googleCalendar.js`: GoogleCalendar 
+
 ## Publicar en Vercel
 
-Importar el repositorio, framework **Vite**, build `npm run build`, salida `dist`, y cargar las cuatro variables `VITE_FIREBASE_*` en Settings → Environment Variables.
+
 https://tp-2-lopez-valenzuela.vercel.app/
 
